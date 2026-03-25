@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+sqlalchemy
+psycopg2-binary
+pydantic
+celery
+passlib[bcrypt]
+pyjwt
+structlog
+pika
